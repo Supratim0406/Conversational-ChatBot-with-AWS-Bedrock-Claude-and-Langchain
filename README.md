@@ -1,4 +1,4 @@
-# ConversantionalChatBot-with-ASWS-Bedrock-Langchain
+# ConversantionalChatBot-with-AWS-Bedrock-Langchain
 
 ## Flow Diagram
 ```
